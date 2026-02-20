@@ -1,0 +1,192 @@
+{
+  "title": "《青春校园恋爱故事》",
+  "total_images": 20,
+  "style_guide": {
+    "art_style": "anime manga style, clean lines, vibrant colors",
+    "aspect_ratio": "16:9",
+    "color_palette": "warm pastel tones with high contrast",
+    "character_consistency": "maintain character designs across all scenes"
+  },
+  "images": [
+    {
+      "shot_id": "scene_1_shot_1",
+      "scene_id": "scene_1",
+      "scene_title": "开场",
+      "type": "establishing",
+      "file": "scene_1_shot_1.png",
+      "duration": 3,
+      "prompt": "wide establishing shot of 学校走廊, 早晨, 阳光明媚，充满希望, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_1_shot_2",
+      "scene_id": "scene_1",
+      "scene_title": "开场",
+      "type": "dialogue",
+      "file": "scene_1_shot_2.png",
+      "duration": 4,
+      "prompt": "黑色长发，校服, 开心 expression, speaking, 学校走廊, 早晨, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_1_shot_3",
+      "scene_id": "scene_1",
+      "scene_title": "开场",
+      "type": "dialogue",
+      "file": "scene_1_shot_3.png",
+      "duration": 4,
+      "prompt": "短发，眼镜，休闲装, 平静 expression, speaking, 学校走廊, 早晨, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_1_shot_action",
+      "scene_id": "scene_1",
+      "scene_title": "开场",
+      "type": "action",
+      "file": "scene_1_shot_action.png",
+      "duration": 3,
+      "prompt": "主角A挥手打招呼，主角B轻轻点头回应, 学校走廊, 早晨, dynamic pose, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_2_shot_1",
+      "scene_id": "scene_2",
+      "scene_title": "相遇",
+      "type": "establishing",
+      "file": "scene_2_shot_1.png",
+      "duration": 3,
+      "prompt": "wide establishing shot of 图书馆, 午后, 安静祥和, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_2_shot_2",
+      "scene_id": "scene_2",
+      "scene_title": "相遇",
+      "type": "dialogue",
+      "file": "scene_2_shot_2.png",
+      "duration": 4,
+      "prompt": "短发，眼镜，休闲装, 惊讶 expression, speaking, 图书馆, 午后, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_2_shot_3",
+      "scene_id": "scene_2",
+      "scene_title": "相遇",
+      "type": "dialogue",
+      "file": "scene_2_shot_3.png",
+      "duration": 4,
+      "prompt": "黑色长发，校服, 惊喜 expression, speaking, 图书馆, 午后, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_2_shot_action",
+      "scene_id": "scene_2",
+      "scene_title": "相遇",
+      "type": "action",
+      "file": "scene_2_shot_action.png",
+      "duration": 3,
+      "prompt": "两人同时伸手去拿同一本书，尴尬又惊喜地对视, 图书馆, 午后, dynamic pose, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_3_shot_1",
+      "scene_id": "scene_3",
+      "scene_title": "冲突",
+      "type": "establishing",
+      "file": "scene_3_shot_1.png",
+      "duration": 3,
+      "prompt": "wide establishing shot of 天台, 黄昏, 紧张，夕阳余晖, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_3_shot_2",
+      "scene_id": "scene_3",
+      "scene_title": "冲突",
+      "type": "dialogue",
+      "file": "scene_3_shot_2.png",
+      "duration": 4,
+      "prompt": "黑色长发，校服, 伤心 expression, speaking, 天台, 黄昏, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_3_shot_3",
+      "scene_id": "scene_3",
+      "scene_title": "冲突",
+      "type": "dialogue",
+      "file": "scene_3_shot_3.png",
+      "duration": 4,
+      "prompt": "短发，眼镜，休闲装, 内疚 expression, speaking, 天台, 黄昏, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_3_shot_action",
+      "scene_id": "scene_3",
+      "scene_title": "冲突",
+      "type": "action",
+      "file": "scene_3_shot_action.png",
+      "duration": 3,
+      "prompt": "主角A转过身去，主角B犹豫着想要伸手, 天台, 黄昏, dynamic pose, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_4_shot_1",
+      "scene_id": "scene_4",
+      "scene_title": "和解",
+      "type": "establishing",
+      "file": "scene_4_shot_1.png",
+      "duration": 3,
+      "prompt": "wide establishing shot of 公园, 傍晚, 温馨，微风习习, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_4_shot_2",
+      "scene_id": "scene_4",
+      "scene_title": "和解",
+      "type": "dialogue",
+      "file": "scene_4_shot_2.png",
+      "duration": 4,
+      "prompt": "短发，眼镜，休闲装, 真诚 expression, speaking, 公园, 傍晚, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_4_shot_3",
+      "scene_id": "scene_4",
+      "scene_title": "和解",
+      "type": "dialogue",
+      "file": "scene_4_shot_3.png",
+      "duration": 4,
+      "prompt": "黑色长发，校服, 微笑 expression, speaking, 公园, 傍晚, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_4_shot_action",
+      "scene_id": "scene_4",
+      "scene_title": "和解",
+      "type": "action",
+      "file": "scene_4_shot_action.png",
+      "duration": 3,
+      "prompt": "主角B深深鞠躬道歉，主角A笑着拉起他的手, 公园, 傍晚, dynamic pose, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_5_shot_1",
+      "scene_id": "scene_5",
+      "scene_title": "结局",
+      "type": "establishing",
+      "file": "scene_5_shot_1.png",
+      "duration": 3,
+      "prompt": "wide establishing shot of 樱花树下, 春天, 浪漫，樱花飞舞, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_5_shot_2",
+      "scene_id": "scene_5",
+      "scene_title": "结局",
+      "type": "dialogue",
+      "file": "scene_5_shot_2.png",
+      "duration": 4,
+      "prompt": "黑色长发，校服, 感动 expression, speaking, 樱花树下, 春天, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_5_shot_3",
+      "scene_id": "scene_5",
+      "scene_title": "结局",
+      "type": "dialogue",
+      "file": "scene_5_shot_3.png",
+      "duration": 4,
+      "prompt": "短发，眼镜，休闲装, 温柔 expression, speaking, 樱花树下, 春天, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    },
+    {
+      "shot_id": "scene_5_shot_action",
+      "scene_id": "scene_5",
+      "scene_title": "结局",
+      "type": "action",
+      "file": "scene_5_shot_action.png",
+      "duration": 3,
+      "prompt": "樱花飘落，两人相视而笑，画面定格, 樱花树下, 春天, dynamic pose, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+    }
+  ]
+}

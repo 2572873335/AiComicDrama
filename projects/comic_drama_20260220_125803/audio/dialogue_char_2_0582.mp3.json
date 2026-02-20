@@ -1,0 +1,9 @@
+{
+  "type": "dialogue",
+  "character": "主角B",
+  "voice_type": "温和少年音",
+  "emotion": "内疚",
+  "text": "我只是...不知道该怎么表达。",
+  "status": "placeholder",
+  "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+}

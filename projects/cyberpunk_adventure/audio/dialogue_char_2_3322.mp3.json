@@ -1,0 +1,9 @@
+{
+  "type": "dialogue",
+  "character": "主角B",
+  "voice_type": "温和少年音",
+  "emotion": "惊讶",
+  "text": "这本书...你也喜欢吗？",
+  "status": "placeholder",
+  "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+}

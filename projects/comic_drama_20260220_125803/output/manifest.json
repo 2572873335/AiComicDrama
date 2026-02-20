@@ -1,0 +1,22 @@
+{
+  "project_name": "《青春校园恋爱故事》",
+  "theme": "青春校园恋爱故事",
+  "completion_status": "completed",
+  "output_files": {
+    "video": "final.mp4",
+    "subtitles": "subtitles.srt",
+    "post_process_script": "post_process.py"
+  },
+  "assets": {
+    "scripts": "scripts/",
+    "storyboards": "storyboards/",
+    "images": "images/",
+    "audio": "audio/",
+    "video": "video/"
+  },
+  "notes": [
+    "所有占位文件需要替换为真实生成的内容",
+    "使用 video/edit_script.py 合成视频草稿",
+    "使用 output/post_process.py 添加字幕和特效"
+  ]
+}

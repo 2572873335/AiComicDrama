@@ -1,0 +1,204 @@
+{
+  "project_info": {
+    "name": "cyberpunk_adventure",
+    "theme": "赛博朋克城市冒险",
+    "description": "",
+    "target_duration": "3-5分钟",
+    "style": "日系漫画风格",
+    "created_at": "2026-02-20T13:02:06.466018",
+    "updated_at": "2026-02-20T13:02:26.879985"
+  },
+  "stages": [
+    {
+      "id": "script",
+      "name": "剧本生成",
+      "description": "根据主题生成完整的漫剧剧本，包括场景、对话、角色设定",
+      "status": "completed",
+      "order": 1,
+      "artifacts": [
+        "scripts/script.json",
+        "scripts/characters.json"
+      ],
+      "acceptance_criteria": [
+        "剧本包含至少5个场景",
+        "每个场景有详细的场景描述",
+        "所有角色都有完整的设定",
+        "对话自然流畅，符合角色性格"
+      ],
+      "details": {
+        "scenes_count": 5,
+        "characters_count": 2,
+        "output_files": [
+          "script.json",
+          "characters.json",
+          "script.txt"
+        ]
+      }
+    },
+    {
+      "id": "storyboard",
+      "name": "分镜设计",
+      "description": "将剧本转换为分镜脚本，定义每个镜头的画面构图和动作",
+      "status": "completed",
+      "order": 2,
+      "artifacts": [
+        "storyboards/storyboard.json"
+      ],
+      "acceptance_criteria": [
+        "每个场景至少包含3个分镜",
+        "每个分镜有详细的画面描述",
+        "标注镜头运动和转场效果",
+        "图像生成提示词已准备"
+      ],
+      "details": {
+        "scenes_count": 5,
+        "total_shots": 20,
+        "average_shots_per_scene": 4.0,
+        "output_files": [
+          "storyboard.json",
+          "visual_preview.md"
+        ]
+      }
+    },
+    {
+      "id": "images",
+      "name": "图像生成",
+      "description": "根据分镜描述生成所有场景的高质量图像",
+      "status": "completed",
+      "order": 3,
+      "artifacts": [
+        "images/scene_*.png"
+      ],
+      "acceptance_criteria": [
+        "所有分镜都有对应的图像",
+        "图像风格统一，符合设定",
+        "图像分辨率符合要求(1920x1080)",
+        "图像质量达到发布标准"
+      ],
+      "details": {
+        "total_shots": 20,
+        "generated": 20,
+        "failed": 0,
+        "output_files": [
+          "images/scene_1_shot_1.png",
+          "images/scene_1_shot_2.png",
+          "images/scene_1_shot_3.png",
+          "images/scene_1_shot_action.png",
+          "images/scene_2_shot_1.png",
+          "images/scene_2_shot_2.png",
+          "images/scene_2_shot_3.png",
+          "images/scene_2_shot_action.png",
+          "images/scene_3_shot_1.png",
+          "images/scene_3_shot_2.png",
+          "images/scene_3_shot_3.png",
+          "images/scene_3_shot_action.png",
+          "images/scene_4_shot_1.png",
+          "images/scene_4_shot_2.png",
+          "images/scene_4_shot_3.png",
+          "images/scene_4_shot_action.png",
+          "images/scene_5_shot_1.png",
+          "images/scene_5_shot_2.png",
+          "images/scene_5_shot_3.png",
+          "images/scene_5_shot_action.png",
+          "images/manifest.json"
+        ]
+      }
+    },
+    {
+      "id": "voice",
+      "name": "配音合成",
+      "description": "生成旁白和角色对话的配音音频",
+      "status": "completed",
+      "order": 4,
+      "artifacts": [
+        "audio/narration_*.mp3",
+        "audio/dialogue_*.mp3"
+      ],
+      "acceptance_criteria": [
+        "所有旁白都有配音",
+        "所有对话都有对应的角色配音",
+        "音频质量清晰，无杂音",
+        "语速和语调符合场景情绪"
+      ],
+      "details": {
+        "total_audio_files": 15,
+        "narrations": 5,
+        "dialogues": 10,
+        "output_files": [
+          "audio/narration_scene_1.mp3",
+          "audio/narration_scene_2.mp3",
+          "audio/narration_scene_3.mp3",
+          "audio/narration_scene_4.mp3",
+          "audio/narration_scene_5.mp3",
+          "audio/dialogue_char_1_8355.mp3",
+          "audio/dialogue_char_2_3392.mp3",
+          "audio/dialogue_char_2_3322.mp3",
+          "audio/dialogue_char_1_7580.mp3",
+          "audio/dialogue_char_1_0558.mp3",
+          "audio/dialogue_char_2_8830.mp3",
+          "audio/dialogue_char_2_5943.mp3",
+          "audio/dialogue_char_1_9347.mp3",
+          "audio/dialogue_char_1_7336.mp3",
+          "audio/dialogue_char_2_7345.mp3",
+          "audio/manifest.json"
+        ]
+      }
+    },
+    {
+      "id": "video",
+      "name": "视频合成",
+      "description": "将图像和配音合成为完整的视频",
+      "status": "completed",
+      "order": 5,
+      "artifacts": [
+        "video/draft.mp4"
+      ],
+      "acceptance_criteria": [
+        "视频流畅播放，无卡顿",
+        "音画同步准确",
+        "转场效果自然",
+        "时长符合预期"
+      ],
+      "details": {
+        "total_images": 20,
+        "total_audio": 15,
+        "duration_estimate": 70,
+        "output_files": [
+          "video/draft.mp4",
+          "video/timeline.json",
+          "video/edit_script.py"
+        ]
+      }
+    },
+    {
+      "id": "post_process",
+      "name": "后期处理",
+      "description": "添加字幕、特效、背景音乐、调色等",
+      "status": "completed",
+      "order": 6,
+      "artifacts": [
+        "output/final.mp4",
+        "output/subtitles.srt"
+      ],
+      "acceptance_criteria": [
+        "字幕准确对应配音",
+        "背景音乐不盖过人声",
+        "色彩调整统一",
+        "特效自然不突兀"
+      ],
+      "details": {
+        "subtitles_generated": true,
+        "effects_added": [
+          "fade_transition",
+          "text_overlay"
+        ],
+        "output_files": [
+          "output/final.mp4",
+          "output/subtitles.srt",
+          "output/post_process.py",
+          "output/manifest.json"
+        ]
+      }
+    }
+  ]
+}

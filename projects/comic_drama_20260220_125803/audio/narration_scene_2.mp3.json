@@ -1,0 +1,8 @@
+{
+  "type": "narration",
+  "scene_id": "scene_2",
+  "text": "午后的图书馆里，阳光透过窗户洒在书架上。",
+  "voice": "zh-CN-XiaoxiaoNeural (旁白)",
+  "status": "placeholder",
+  "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "narration",
+  "scene_id": "scene_4",
+  "text": "误会终于解开了，两人坐在长椅上，夕阳染红了天空。",
+  "voice": "zh-CN-XiaoxiaoNeural (旁白)",
+  "status": "placeholder",
+  "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+}

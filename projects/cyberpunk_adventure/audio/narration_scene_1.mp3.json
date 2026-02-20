@@ -1,0 +1,8 @@
+{
+  "type": "narration",
+  "scene_id": "scene_1",
+  "text": "新学期开始了，樱花飘落的校园里充满了青春的气息。",
+  "voice": "zh-CN-XiaoxiaoNeural (旁白)",
+  "status": "placeholder",
+  "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+}

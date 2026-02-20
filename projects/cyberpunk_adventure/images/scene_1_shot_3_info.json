@@ -1,0 +1,8 @@
+{
+  "shot_id": "scene_1_shot_3",
+  "type": "dialogue",
+  "description": "对话镜头 - 主角B: 嗯，早上好。...",
+  "prompt": "短发，眼镜，休闲装, 平静 expression, speaking, 学校走廊, 早晨, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution",
+  "status": "placeholder",
+  "note": "这是一个占位文件。实际使用时，这里应该调用图像生成API生成真实图像。"
+}

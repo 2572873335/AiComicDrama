@@ -1,0 +1,9 @@
+{
+  "type": "dialogue",
+  "character": "主角A",
+  "voice_type": "清脆少女音",
+  "emotion": "感动",
+  "text": "谢谢你一直陪在我身边。",
+  "status": "placeholder",
+  "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+}

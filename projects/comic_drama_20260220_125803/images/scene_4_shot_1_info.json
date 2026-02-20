@@ -1,0 +1,8 @@
+{
+  "shot_id": "scene_4_shot_1",
+  "type": "establishing",
+  "description": "场景建立镜头 - 公园",
+  "prompt": "wide establishing shot of 公园, 傍晚, 温馨，微风习习, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution",
+  "status": "placeholder",
+  "note": "这是一个占位文件。实际使用时，这里应该调用图像生成API生成真实图像。"
+}

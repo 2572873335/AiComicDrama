@@ -1,0 +1,8 @@
+{
+  "shot_id": "scene_4_shot_action",
+  "type": "action",
+  "description": "动作镜头 - 主角B深深鞠躬道歉，主角A笑着拉起他的手...",
+  "prompt": "主角B深深鞠躬道歉，主角A笑着拉起他的手, 公园, 傍晚, dynamic pose, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution",
+  "status": "placeholder",
+  "note": "这是一个占位文件。实际使用时，这里应该调用图像生成API生成真实图像。"
+}

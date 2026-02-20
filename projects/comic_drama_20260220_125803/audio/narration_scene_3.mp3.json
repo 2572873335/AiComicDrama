@@ -1,0 +1,8 @@
+{
+  "type": "narration",
+  "scene_id": "scene_3",
+  "text": "误会产生了，两人站在天台上，气氛有些凝重。",
+  "voice": "zh-CN-XiaoxiaoNeural (旁白)",
+  "status": "placeholder",
+  "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+}

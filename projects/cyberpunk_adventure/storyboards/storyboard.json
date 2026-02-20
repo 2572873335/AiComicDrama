@@ -1,0 +1,288 @@
+{
+  "title": "《赛博朋克城市冒险》",
+  "theme": "赛博朋克城市冒险",
+  "total_scenes": 5,
+  "style_guide": {
+    "art_style": "anime manga style, clean lines, vibrant colors",
+    "aspect_ratio": "16:9",
+    "color_palette": "warm pastel tones with high contrast",
+    "character_consistency": "maintain character designs across all scenes"
+  },
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "scene_title": "开场",
+      "narration": "新学期开始了，樱花飘落的校园里充满了青春的气息。",
+      "shot_count": 4,
+      "shots": [
+        {
+          "shot_id": "scene_1_shot_1",
+          "type": "establishing",
+          "description": "场景建立镜头 - 学校走廊",
+          "composition": "广角镜头，展示整个场景环境",
+          "camera_movement": "缓慢推进或固定",
+          "lighting": "阳光明媚，充满希望",
+          "duration_seconds": 3,
+          "image_prompt": "wide establishing shot of 学校走廊, 早晨, 阳光明媚，充满希望, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_1_shot_2",
+          "type": "dialogue",
+          "description": "对话镜头 - 主角A: 早上好！今天也要加油哦！...",
+          "composition": "中景或特写，聚焦说话角色",
+          "camera_movement": "固定或轻微跟随",
+          "lighting": "阳光明媚，充满希望",
+          "duration_seconds": 4,
+          "character": "主角A",
+          "emotion": "开心",
+          "dialogue_text": "早上好！今天也要加油哦！",
+          "image_prompt": "黑色长发，校服, 开心 expression, speaking, 学校走廊, 早晨, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_1_shot_3",
+          "type": "dialogue",
+          "description": "对话镜头 - 主角B: 嗯，早上好。...",
+          "composition": "中景或特写，聚焦说话角色",
+          "camera_movement": "固定或轻微跟随",
+          "lighting": "阳光明媚，充满希望",
+          "duration_seconds": 4,
+          "character": "主角B",
+          "emotion": "平静",
+          "dialogue_text": "嗯，早上好。",
+          "image_prompt": "短发，眼镜，休闲装, 平静 expression, speaking, 学校走廊, 早晨, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_1_shot_action",
+          "type": "action",
+          "description": "动作镜头 - 主角A挥手打招呼，主角B轻轻点头回应...",
+          "composition": "中景，展示角色动作",
+          "camera_movement": "跟随动作",
+          "lighting": "阳光明媚，充满希望",
+          "duration_seconds": 3,
+          "action_description": "主角A挥手打招呼，主角B轻轻点头回应",
+          "image_prompt": "主角A挥手打招呼，主角B轻轻点头回应, 学校走廊, 早晨, dynamic pose, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "scene_title": "相遇",
+      "narration": "午后的图书馆里，阳光透过窗户洒在书架上。",
+      "shot_count": 4,
+      "shots": [
+        {
+          "shot_id": "scene_2_shot_1",
+          "type": "establishing",
+          "description": "场景建立镜头 - 图书馆",
+          "composition": "广角镜头，展示整个场景环境",
+          "camera_movement": "缓慢推进或固定",
+          "lighting": "安静祥和",
+          "duration_seconds": 3,
+          "image_prompt": "wide establishing shot of 图书馆, 午后, 安静祥和, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_2_shot_2",
+          "type": "dialogue",
+          "description": "对话镜头 - 主角B: 这本书...你也喜欢吗？...",
+          "composition": "中景或特写，聚焦说话角色",
+          "camera_movement": "固定或轻微跟随",
+          "lighting": "安静祥和",
+          "duration_seconds": 4,
+          "character": "主角B",
+          "emotion": "惊讶",
+          "dialogue_text": "这本书...你也喜欢吗？",
+          "image_prompt": "短发，眼镜，休闲装, 惊讶 expression, speaking, 图书馆, 午后, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_2_shot_3",
+          "type": "dialogue",
+          "description": "对话镜头 - 主角A: 是啊！没想到你也看过！...",
+          "composition": "中景或特写，聚焦说话角色",
+          "camera_movement": "固定或轻微跟随",
+          "lighting": "安静祥和",
+          "duration_seconds": 4,
+          "character": "主角A",
+          "emotion": "惊喜",
+          "dialogue_text": "是啊！没想到你也看过！",
+          "image_prompt": "黑色长发，校服, 惊喜 expression, speaking, 图书馆, 午后, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_2_shot_action",
+          "type": "action",
+          "description": "动作镜头 - 两人同时伸手去拿同一本书，尴尬又惊喜地对视...",
+          "composition": "中景，展示角色动作",
+          "camera_movement": "跟随动作",
+          "lighting": "安静祥和",
+          "duration_seconds": 3,
+          "action_description": "两人同时伸手去拿同一本书，尴尬又惊喜地对视",
+          "image_prompt": "两人同时伸手去拿同一本书，尴尬又惊喜地对视, 图书馆, 午后, dynamic pose, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "scene_title": "冲突",
+      "narration": "误会产生了，两人站在天台上，气氛有些凝重。",
+      "shot_count": 4,
+      "shots": [
+        {
+          "shot_id": "scene_3_shot_1",
+          "type": "establishing",
+          "description": "场景建立镜头 - 天台",
+          "composition": "广角镜头，展示整个场景环境",
+          "camera_movement": "缓慢推进或固定",
+          "lighting": "紧张，夕阳余晖",
+          "duration_seconds": 3,
+          "image_prompt": "wide establishing shot of 天台, 黄昏, 紧张，夕阳余晖, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_3_shot_2",
+          "type": "dialogue",
+          "description": "对话镜头 - 主角A: 你为什么不相信我？...",
+          "composition": "中景或特写，聚焦说话角色",
+          "camera_movement": "固定或轻微跟随",
+          "lighting": "紧张，夕阳余晖",
+          "duration_seconds": 4,
+          "character": "主角A",
+          "emotion": "伤心",
+          "dialogue_text": "你为什么不相信我？",
+          "image_prompt": "黑色长发，校服, 伤心 expression, speaking, 天台, 黄昏, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_3_shot_3",
+          "type": "dialogue",
+          "description": "对话镜头 - 主角B: 我只是...不知道该怎么表达。...",
+          "composition": "中景或特写，聚焦说话角色",
+          "camera_movement": "固定或轻微跟随",
+          "lighting": "紧张，夕阳余晖",
+          "duration_seconds": 4,
+          "character": "主角B",
+          "emotion": "内疚",
+          "dialogue_text": "我只是...不知道该怎么表达。",
+          "image_prompt": "短发，眼镜，休闲装, 内疚 expression, speaking, 天台, 黄昏, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_3_shot_action",
+          "type": "action",
+          "description": "动作镜头 - 主角A转过身去，主角B犹豫着想要伸手...",
+          "composition": "中景，展示角色动作",
+          "camera_movement": "跟随动作",
+          "lighting": "紧张，夕阳余晖",
+          "duration_seconds": 3,
+          "action_description": "主角A转过身去，主角B犹豫着想要伸手",
+          "image_prompt": "主角A转过身去，主角B犹豫着想要伸手, 天台, 黄昏, dynamic pose, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4",
+      "scene_title": "和解",
+      "narration": "误会终于解开了，两人坐在长椅上，夕阳染红了天空。",
+      "shot_count": 4,
+      "shots": [
+        {
+          "shot_id": "scene_4_shot_1",
+          "type": "establishing",
+          "description": "场景建立镜头 - 公园",
+          "composition": "广角镜头，展示整个场景环境",
+          "camera_movement": "缓慢推进或固定",
+          "lighting": "温馨，微风习习",
+          "duration_seconds": 3,
+          "image_prompt": "wide establishing shot of 公园, 傍晚, 温馨，微风习习, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_4_shot_2",
+          "type": "dialogue",
+          "description": "对话镜头 - 主角B: 对不起，我不该怀疑你。...",
+          "composition": "中景或特写，聚焦说话角色",
+          "camera_movement": "固定或轻微跟随",
+          "lighting": "温馨，微风习习",
+          "duration_seconds": 4,
+          "character": "主角B",
+          "emotion": "真诚",
+          "dialogue_text": "对不起，我不该怀疑你。",
+          "image_prompt": "短发，眼镜，休闲装, 真诚 expression, speaking, 公园, 傍晚, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_4_shot_3",
+          "type": "dialogue",
+          "description": "对话镜头 - 主角A: 没关系，我们以后要更加信任彼此哦！...",
+          "composition": "中景或特写，聚焦说话角色",
+          "camera_movement": "固定或轻微跟随",
+          "lighting": "温馨，微风习习",
+          "duration_seconds": 4,
+          "character": "主角A",
+          "emotion": "微笑",
+          "dialogue_text": "没关系，我们以后要更加信任彼此哦！",
+          "image_prompt": "黑色长发，校服, 微笑 expression, speaking, 公园, 傍晚, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_4_shot_action",
+          "type": "action",
+          "description": "动作镜头 - 主角B深深鞠躬道歉，主角A笑着拉起他的手...",
+          "composition": "中景，展示角色动作",
+          "camera_movement": "跟随动作",
+          "lighting": "温馨，微风习习",
+          "duration_seconds": 3,
+          "action_description": "主角B深深鞠躬道歉，主角A笑着拉起他的手",
+          "image_prompt": "主角B深深鞠躬道歉，主角A笑着拉起他的手, 公园, 傍晚, dynamic pose, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5",
+      "scene_title": "结局",
+      "narration": "又是一年樱花季，两人的友谊已经升华成了更深的羁绊。",
+      "shot_count": 4,
+      "shots": [
+        {
+          "shot_id": "scene_5_shot_1",
+          "type": "establishing",
+          "description": "场景建立镜头 - 樱花树下",
+          "composition": "广角镜头，展示整个场景环境",
+          "camera_movement": "缓慢推进或固定",
+          "lighting": "浪漫，樱花飞舞",
+          "duration_seconds": 3,
+          "image_prompt": "wide establishing shot of 樱花树下, 春天, 浪漫，樱花飞舞, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_5_shot_2",
+          "type": "dialogue",
+          "description": "对话镜头 - 主角A: 谢谢你一直陪在我身边。...",
+          "composition": "中景或特写，聚焦说话角色",
+          "camera_movement": "固定或轻微跟随",
+          "lighting": "浪漫，樱花飞舞",
+          "duration_seconds": 4,
+          "character": "主角A",
+          "emotion": "感动",
+          "dialogue_text": "谢谢你一直陪在我身边。",
+          "image_prompt": "黑色长发，校服, 感动 expression, speaking, 樱花树下, 春天, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_5_shot_3",
+          "type": "dialogue",
+          "description": "对话镜头 - 主角B: 我也是。以后也请多多关照。...",
+          "composition": "中景或特写，聚焦说话角色",
+          "camera_movement": "固定或轻微跟随",
+          "lighting": "浪漫，樱花飞舞",
+          "duration_seconds": 4,
+          "character": "主角B",
+          "emotion": "温柔",
+          "dialogue_text": "我也是。以后也请多多关照。",
+          "image_prompt": "短发，眼镜，休闲装, 温柔 expression, speaking, 樱花树下, 春天, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        },
+        {
+          "shot_id": "scene_5_shot_action",
+          "type": "action",
+          "description": "动作镜头 - 樱花飘落，两人相视而笑，画面定格...",
+          "composition": "中景，展示角色动作",
+          "camera_movement": "跟随动作",
+          "lighting": "浪漫，樱花飞舞",
+          "duration_seconds": 3,
+          "action_description": "樱花飘落，两人相视而笑，画面定格",
+          "image_prompt": "樱花飘落，两人相视而笑，画面定格, 樱花树下, 春天, dynamic pose, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution"
+        }
+      ]
+    }
+  ]
+}

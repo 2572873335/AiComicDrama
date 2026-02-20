@@ -1,0 +1,7 @@
+# 占位图像: scene_3_shot_action
+# 描述: 动作镜头 - 主角A转过身去，主角B犹豫着想要伸手...
+# 提示词: 主角A转过身去，主角B犹豫着想要伸手, 天台, 黄昏, dynamic pose, anime style, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution
+# 
+# 注意：这是一个占位文件。
+# 在实际部署中，这里应该调用图像生成API（如Midjourney、DALL-E 3、Stable Diffusion等）
+# 使用上面的提示词生成真实的PNG图像。

@@ -1,0 +1,162 @@
+[
+  {
+    "time": 0,
+    "image": "scene_1_shot_1.png",
+    "duration": 3,
+    "narration": "narration_scene_1.mp3",
+    "scene_id": "scene_1",
+    "scene_title": "开场"
+  },
+  {
+    "time": 3,
+    "image": "scene_1_shot_2.png",
+    "duration": 4,
+    "narration": "narration_scene_1.mp3",
+    "scene_id": "scene_1",
+    "scene_title": "开场"
+  },
+  {
+    "time": 7,
+    "image": "scene_1_shot_3.png",
+    "duration": 4,
+    "narration": "narration_scene_1.mp3",
+    "scene_id": "scene_1",
+    "scene_title": "开场"
+  },
+  {
+    "time": 11,
+    "image": "scene_1_shot_action.png",
+    "duration": 3,
+    "narration": "narration_scene_1.mp3",
+    "scene_id": "scene_1",
+    "scene_title": "开场"
+  },
+  {
+    "time": 14,
+    "image": "scene_2_shot_1.png",
+    "duration": 3,
+    "narration": "narration_scene_2.mp3",
+    "scene_id": "scene_2",
+    "scene_title": "相遇"
+  },
+  {
+    "time": 17,
+    "image": "scene_2_shot_2.png",
+    "duration": 4,
+    "narration": "narration_scene_2.mp3",
+    "scene_id": "scene_2",
+    "scene_title": "相遇"
+  },
+  {
+    "time": 21,
+    "image": "scene_2_shot_3.png",
+    "duration": 4,
+    "narration": "narration_scene_2.mp3",
+    "scene_id": "scene_2",
+    "scene_title": "相遇"
+  },
+  {
+    "time": 25,
+    "image": "scene_2_shot_action.png",
+    "duration": 3,
+    "narration": "narration_scene_2.mp3",
+    "scene_id": "scene_2",
+    "scene_title": "相遇"
+  },
+  {
+    "time": 28,
+    "image": "scene_3_shot_1.png",
+    "duration": 3,
+    "narration": "narration_scene_3.mp3",
+    "scene_id": "scene_3",
+    "scene_title": "冲突"
+  },
+  {
+    "time": 31,
+    "image": "scene_3_shot_2.png",
+    "duration": 4,
+    "narration": "narration_scene_3.mp3",
+    "scene_id": "scene_3",
+    "scene_title": "冲突"
+  },
+  {
+    "time": 35,
+    "image": "scene_3_shot_3.png",
+    "duration": 4,
+    "narration": "narration_scene_3.mp3",
+    "scene_id": "scene_3",
+    "scene_title": "冲突"
+  },
+  {
+    "time": 39,
+    "image": "scene_3_shot_action.png",
+    "duration": 3,
+    "narration": "narration_scene_3.mp3",
+    "scene_id": "scene_3",
+    "scene_title": "冲突"
+  },
+  {
+    "time": 42,
+    "image": "scene_4_shot_1.png",
+    "duration": 3,
+    "narration": "narration_scene_4.mp3",
+    "scene_id": "scene_4",
+    "scene_title": "和解"
+  },
+  {
+    "time": 45,
+    "image": "scene_4_shot_2.png",
+    "duration": 4,
+    "narration": "narration_scene_4.mp3",
+    "scene_id": "scene_4",
+    "scene_title": "和解"
+  },
+  {
+    "time": 49,
+    "image": "scene_4_shot_3.png",
+    "duration": 4,
+    "narration": "narration_scene_4.mp3",
+    "scene_id": "scene_4",
+    "scene_title": "和解"
+  },
+  {
+    "time": 53,
+    "image": "scene_4_shot_action.png",
+    "duration": 3,
+    "narration": "narration_scene_4.mp3",
+    "scene_id": "scene_4",
+    "scene_title": "和解"
+  },
+  {
+    "time": 56,
+    "image": "scene_5_shot_1.png",
+    "duration": 3,
+    "narration": "narration_scene_5.mp3",
+    "scene_id": "scene_5",
+    "scene_title": "结局"
+  },
+  {
+    "time": 59,
+    "image": "scene_5_shot_2.png",
+    "duration": 4,
+    "narration": "narration_scene_5.mp3",
+    "scene_id": "scene_5",
+    "scene_title": "结局"
+  },
+  {
+    "time": 63,
+    "image": "scene_5_shot_3.png",
+    "duration": 4,
+    "narration": "narration_scene_5.mp3",
+    "scene_id": "scene_5",
+    "scene_title": "结局"
+  },
+  {
+    "time": 67,
+    "image": "scene_5_shot_action.png",
+    "duration": 3,
+    "narration": "narration_scene_5.mp3",
+    "scene_id": "scene_5",
+    "scene_title": "结局"
+  }
+]

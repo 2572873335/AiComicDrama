@@ -1,0 +1,151 @@
+{
+  "title": "《赛博朋克城市冒险》",
+  "total_files": 15,
+  "audio_files": [
+    {
+      "filename": "narration_scene_1.mp3",
+      "type": "narration",
+      "scene_id": "scene_1",
+      "text": "新学期开始了，樱花飘落的校园里充满了青春的气息。",
+      "voice": "zh-CN-XiaoxiaoNeural (旁白)",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    },
+    {
+      "filename": "narration_scene_2.mp3",
+      "type": "narration",
+      "scene_id": "scene_2",
+      "text": "午后的图书馆里，阳光透过窗户洒在书架上。",
+      "voice": "zh-CN-XiaoxiaoNeural (旁白)",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    },
+    {
+      "filename": "narration_scene_3.mp3",
+      "type": "narration",
+      "scene_id": "scene_3",
+      "text": "误会产生了，两人站在天台上，气氛有些凝重。",
+      "voice": "zh-CN-XiaoxiaoNeural (旁白)",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    },
+    {
+      "filename": "narration_scene_4.mp3",
+      "type": "narration",
+      "scene_id": "scene_4",
+      "text": "误会终于解开了，两人坐在长椅上，夕阳染红了天空。",
+      "voice": "zh-CN-XiaoxiaoNeural (旁白)",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    },
+    {
+      "filename": "narration_scene_5.mp3",
+      "type": "narration",
+      "scene_id": "scene_5",
+      "text": "又是一年樱花季，两人的友谊已经升华成了更深的羁绊。",
+      "voice": "zh-CN-XiaoxiaoNeural (旁白)",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    },
+    {
+      "filename": "dialogue_char_1_8355.mp3",
+      "type": "dialogue",
+      "character": "主角A",
+      "voice_type": "清脆少女音",
+      "emotion": "开心",
+      "text": "早上好！今天也要加油哦！",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    },
+    {
+      "filename": "dialogue_char_2_3392.mp3",
+      "type": "dialogue",
+      "character": "主角B",
+      "voice_type": "温和少年音",
+      "emotion": "平静",
+      "text": "嗯，早上好。",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    },
+    {
+      "filename": "dialogue_char_2_3322.mp3",
+      "type": "dialogue",
+      "character": "主角B",
+      "voice_type": "温和少年音",
+      "emotion": "惊讶",
+      "text": "这本书...你也喜欢吗？",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    },
+    {
+      "filename": "dialogue_char_1_7580.mp3",
+      "type": "dialogue",
+      "character": "主角A",
+      "voice_type": "清脆少女音",
+      "emotion": "惊喜",
+      "text": "是啊！没想到你也看过！",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    },
+    {
+      "filename": "dialogue_char_1_0558.mp3",
+      "type": "dialogue",
+      "character": "主角A",
+      "voice_type": "清脆少女音",
+      "emotion": "伤心",
+      "text": "你为什么不相信我？",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    },
+    {
+      "filename": "dialogue_char_2_8830.mp3",
+      "type": "dialogue",
+      "character": "主角B",
+      "voice_type": "温和少年音",
+      "emotion": "内疚",
+      "text": "我只是...不知道该怎么表达。",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    },
+    {
+      "filename": "dialogue_char_2_5943.mp3",
+      "type": "dialogue",
+      "character": "主角B",
+      "voice_type": "温和少年音",
+      "emotion": "真诚",
+      "text": "对不起，我不该怀疑你。",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    },
+    {
+      "filename": "dialogue_char_1_9347.mp3",
+      "type": "dialogue",
+      "character": "主角A",
+      "voice_type": "清脆少女音",
+      "emotion": "微笑",
+      "text": "没关系，我们以后要更加信任彼此哦！",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    },
+    {
+      "filename": "dialogue_char_1_7336.mp3",
+      "type": "dialogue",
+      "character": "主角A",
+      "voice_type": "清脆少女音",
+      "emotion": "感动",
+      "text": "谢谢你一直陪在我身边。",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    },
+    {
+      "filename": "dialogue_char_2_7345.mp3",
+      "type": "dialogue",
+      "character": "主角B",
+      "voice_type": "温和少年音",
+      "emotion": "温柔",
+      "text": "我也是。以后也请多多关照。",
+      "status": "placeholder",
+      "note": "这是一个占位文件。实际使用时，这里应该调用语音合成API生成真实音频。"
+    }
+  ]
+}

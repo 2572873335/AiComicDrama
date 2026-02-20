@@ -1,0 +1,24 @@
+# AI漫剧生成系统 - 依赖列表
+
+# 核心依赖（必须）
+# Python 3.8+ 标准库即可运行基础框架
+
+# 可选依赖 - 视频合成（生产环境需要）
+moviepy>=1.0.3
+pillow>=9.0.0
+numpy>=1.21.0
+
+# 可选依赖 - 图像生成API客户端（根据使用的API选择）
+# openai>=1.0.0  # DALL-E 3
+# replicate>=0.15.0  # Stable Diffusion / Midjourney
+# stability-sdk>=0.8.0  # Stability AI
+
+# 可选依赖 - 语音合成API客户端（根据使用的API选择）
+# azure-cognitiveservices-speech>=1.30.0  # Azure TTS
+# elevenlabs>=0.2.0  # ElevenLabs
+# pyttsx3>=2.90  # 本地TTS（Windows）
+
+# 开发依赖
+pytest>=7.0.0
+black>=22.0.0
+flake8>=4.0.0

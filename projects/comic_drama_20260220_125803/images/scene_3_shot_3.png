@@ -1,0 +1,7 @@
+# 占位图像: scene_3_shot_3
+# 描述: 对话镜头 - 主角B: 我只是...不知道该怎么表达。...
+# 提示词: 短发，眼镜，休闲装, 内疚 expression, speaking, 天台, 黄昏, anime style, portrait shot, high quality anime illustration, detailed background, professional manga art style, clean linework, vibrant colors, cinematic composition, 16:9 aspect ratio, 4k resolution
+# 
+# 注意：这是一个占位文件。
+# 在实际部署中，这里应该调用图像生成API（如Midjourney、DALL-E 3、Stable Diffusion等）
+# 使用上面的提示词生成真实的PNG图像。

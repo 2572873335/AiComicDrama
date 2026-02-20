@@ -1,0 +1,130 @@
+[
+  {
+    "timestamp": "2026-02-20T13:02:06.468016",
+    "action": "project_initialized",
+    "message": "项目初始化完成",
+    "details": {}
+  },
+  {
+    "action": "update_stage_script",
+    "status": "completed",
+    "details": {
+      "scenes_count": 5,
+      "characters_count": 2,
+      "output_files": [
+        "script.json",
+        "characters.json",
+        "script.txt"
+      ]
+    },
+    "timestamp": "2026-02-20T13:02:16.619937"
+  },
+  {
+    "action": "update_stage_storyboard",
+    "status": "completed",
+    "details": {
+      "scenes_count": 5,
+      "total_shots": 20,
+      "average_shots_per_scene": 4.0,
+      "output_files": [
+        "storyboard.json",
+        "visual_preview.md"
+      ]
+    },
+    "timestamp": "2026-02-20T13:02:19.973576"
+  },
+  {
+    "action": "update_stage_images",
+    "status": "completed",
+    "details": {
+      "total_shots": 20,
+      "generated": 20,
+      "failed": 0,
+      "output_files": [
+        "images/scene_1_shot_1.png",
+        "images/scene_1_shot_2.png",
+        "images/scene_1_shot_3.png",
+        "images/scene_1_shot_action.png",
+        "images/scene_2_shot_1.png",
+        "images/scene_2_shot_2.png",
+        "images/scene_2_shot_3.png",
+        "images/scene_2_shot_action.png",
+        "images/scene_3_shot_1.png",
+        "images/scene_3_shot_2.png",
+        "images/scene_3_shot_3.png",
+        "images/scene_3_shot_action.png",
+        "images/scene_4_shot_1.png",
+        "images/scene_4_shot_2.png",
+        "images/scene_4_shot_3.png",
+        "images/scene_4_shot_action.png",
+        "images/scene_5_shot_1.png",
+        "images/scene_5_shot_2.png",
+        "images/scene_5_shot_3.png",
+        "images/scene_5_shot_action.png",
+        "images/manifest.json"
+      ]
+    },
+    "timestamp": "2026-02-20T13:02:23.513512"
+  },
+  {
+    "action": "update_stage_voice",
+    "status": "completed",
+    "details": {
+      "total_audio_files": 15,
+      "narrations": 5,
+      "dialogues": 10,
+      "output_files": [
+        "audio/narration_scene_1.mp3",
+        "audio/narration_scene_2.mp3",
+        "audio/narration_scene_3.mp3",
+        "audio/narration_scene_4.mp3",
+        "audio/narration_scene_5.mp3",
+        "audio/dialogue_char_1_8355.mp3",
+        "audio/dialogue_char_2_3392.mp3",
+        "audio/dialogue_char_2_3322.mp3",
+        "audio/dialogue_char_1_7580.mp3",
+        "audio/dialogue_char_1_0558.mp3",
+        "audio/dialogue_char_2_8830.mp3",
+        "audio/dialogue_char_2_5943.mp3",
+        "audio/dialogue_char_1_9347.mp3",
+        "audio/dialogue_char_1_7336.mp3",
+        "audio/dialogue_char_2_7345.mp3",
+        "audio/manifest.json"
+      ]
+    },
+    "timestamp": "2026-02-20T13:02:26.642100"
+  },
+  {
+    "action": "update_stage_video",
+    "status": "completed",
+    "details": {
+      "total_images": 20,
+      "total_audio": 15,
+      "duration_estimate": 70,
+      "output_files": [
+        "video/draft.mp4",
+        "video/timeline.json",
+        "video/edit_script.py"
+      ]
+    },
+    "timestamp": "2026-02-20T13:02:26.763032"
+  },
+  {
+    "action": "update_stage_post_process",
+    "status": "completed",
+    "details": {
+      "subtitles_generated": true,
+      "effects_added": [
+        "fade_transition",
+        "text_overlay"
+      ],
+      "output_files": [
+        "output/final.mp4",
+        "output/subtitles.srt",
+        "output/post_process.py",
+        "output/manifest.json"
+      ]
+    },
+    "timestamp": "2026-02-20T13:02:26.881986"
+  }
+]

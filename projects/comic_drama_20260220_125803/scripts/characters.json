@@ -1,0 +1,20 @@
+[
+  {
+    "id": "char_1",
+    "name": "主角A",
+    "age": "18岁",
+    "gender": "女",
+    "personality": "开朗活泼，充满好奇心",
+    "appearance": "黑色长发，校服",
+    "voice_type": "清脆少女音"
+  },
+  {
+    "id": "char_2",
+    "name": "主角B",
+    "age": "19岁",
+    "gender": "男",
+    "personality": "冷静沉稳，有点内向",
+    "appearance": "短发，眼镜，休闲装",
+    "voice_type": "温和少年音"
+  }
+]
